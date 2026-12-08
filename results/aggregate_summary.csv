@@ -1,0 +1,5 @@
+k,ksara_proved,icut_proved,nukcp_proved,ksara_icut_common_proofs,ksara_nukcp_common_proofs,ksara_only_vs_nukcp_proofs,nukcp_only_vs_ksara_proofs,paired_objectives,wins,ties,losses
+2,60,11,40,11,39,21,1,83,0,80,3
+3,29,3,9,3,9,20,0,83,41,32,10
+4,25,4,12,4,10,15,2,80,2,72,6
+5,21,3,,3,,,,,,,

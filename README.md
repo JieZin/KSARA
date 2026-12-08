@@ -7,11 +7,13 @@ This repository accompanies *Exact Maximum $k$-Club Solving via Dependency-Aware
 | [ksara/](ksara/) | K-SARA solver, build instructions, and third-party license notices |
 | [icut/](icut/) | Patched ParsimoniousKClub implementation of the ICUT baseline |
 | [nukcp/](nukcp/) | Nu$k$CP upstream link and instructions for the baseline configuration |
+| [results/](results/) | Complete per-instance comparisons, component results, baseline runs, and validation instructions |
 
 ## Benchmarks and Supplementary Material
 
 - [Benchmark instance list](benchmarks.csv) gives the 83 DIMACS filenames and the vertex and edge counts declared in their experiment input headers.
 - [Supplementary material](SupplementaryMaterial.pdf) provides correctness proofs for memory-adaptive DARM, the exact search framework, and reversible $k$-DN maintenance, along with the experimental protocol.
+- [Complete experimental results](results/README.md) include the 332 main-comparison rows, all 996 K-SARA component runs, the 747 Nu$k$CP seed runs and best-of-three summary, and all 332 ICUT runs. The results README defines the fields and paired statistics; `python3 results/verify_results.py` checks their consistency.
 
 ## Build K-SARA
 

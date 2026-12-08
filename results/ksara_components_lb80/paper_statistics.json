@@ -1,0 +1,310 @@
+{
+  "exact_search_selected_darm": {
+    "residual_zero": 73,
+    "residual_at_most_lb": 73,
+    "preprocess_proved": 73,
+    "preprocess_proved_nonempty": 0,
+    "residual_zero_not_preprocess_proved": 0,
+    "final_proved": 135,
+    "bnb_proved": 62,
+    "bnb_improved_then_proved": 39
+  },
+  "darm_vs_drm": {
+    "completed_pairs": 229,
+    "darm_smaller": 128,
+    "ties": 101,
+    "drm_smaller": 0,
+    "darm_zero_drm_nonzero": 32,
+    "eliminated_drm_already_proved": 19,
+    "eliminated_new_preprocess_proof": 13,
+    "budget_reached": 88,
+    "budget_completed_pairs": 21,
+    "budget_darm_smaller": 14,
+    "budget_ties": 7,
+    "budget_drm_smaller": 0,
+    "common_final_proved": 135,
+    "darm_preprocess_proved": 73,
+    "drm_preprocess_proved": 61,
+    "darm_only_preprocess_proved": 13,
+    "drm_only_preprocess_proved": 1,
+    "common_proof_geomean_drm_over_darm": 1.2821810368741746
+  },
+  "salb": [
+    {
+      "k": 3,
+      "completed_lb_pairs": 82,
+      "salb_lb_improved": 73,
+      "salb_lb_tied": 9,
+      "salb_lb_worse": 0,
+      "lb_ratio_at_least_1_5": 33,
+      "lb_ratio_at_least_2": 12,
+      "strict_ratio_median": 1.4643378636414692,
+      "ratio_maximum": 4.697136749732801,
+      "completed_reduction_pairs": 61,
+      "salb_residual_smaller": 49,
+      "residual_tied": 12,
+      "salb_residual_larger": 0,
+      "base_preprocess_proved": 1,
+      "salb_preprocess_proved": 9,
+      "base_final_proved": 29,
+      "salb_final_proved": 29,
+      "common_final_proved": 29,
+      "base_slower_on_common_proofs": 23,
+      "common_proof_geomean_base_over_salb": 1.7145828242495749
+    },
+    {
+      "k": 5,
+      "completed_lb_pairs": 63,
+      "salb_lb_improved": 50,
+      "salb_lb_tied": 13,
+      "salb_lb_worse": 0,
+      "lb_ratio_at_least_1_5": 8,
+      "lb_ratio_at_least_2": 1,
+      "strict_ratio_median": 1.1696961187825954,
+      "ratio_maximum": 2.4110052259452814,
+      "completed_reduction_pairs": 44,
+      "salb_residual_smaller": 29,
+      "residual_tied": 15,
+      "salb_residual_larger": 0,
+      "base_preprocess_proved": 1,
+      "salb_preprocess_proved": 8,
+      "base_final_proved": 19,
+      "salb_final_proved": 21,
+      "common_final_proved": 19,
+      "base_slower_on_common_proofs": 4,
+      "common_proof_geomean_base_over_salb": 0.888271685111642
+    }
+  ],
+  "darm_only_preprocess_proofs": [
+    {
+      "k": 2,
+      "instance": "inf-europe_osm.col"
+    },
+    {
+      "k": 2,
+      "instance": "socfb-A-anon.col"
+    },
+    {
+      "k": 2,
+      "instance": "socfb-B-anon.col"
+    },
+    {
+      "k": 2,
+      "instance": "socfb-Penn94.col"
+    },
+    {
+      "k": 2,
+      "instance": "wikipedia_link_en.col"
+    },
+    {
+      "k": 3,
+      "instance": "ca-dblp-2010.col"
+    },
+    {
+      "k": 3,
+      "instance": "ca-dblp-2012.col"
+    },
+    {
+      "k": 3,
+      "instance": "delaunay_n24.col"
+    },
+    {
+      "k": 3,
+      "instance": "inf-roadNet-PA.col"
+    },
+    {
+      "k": 4,
+      "instance": "inf-europe_osm.col"
+    },
+    {
+      "k": 4,
+      "instance": "inf-road-usa.col"
+    },
+    {
+      "k": 4,
+      "instance": "inf-roadNet-CA.col"
+    },
+    {
+      "k": 4,
+      "instance": "inf-roadNet-PA.col"
+    }
+  ],
+  "drm_only_preprocess_proofs": [
+    {
+      "k": 4,
+      "instance": "rt-retweet-crawl.col"
+    }
+  ],
+  "darm_by_k": [
+    {
+      "k": "2",
+      "completed_pairs": "77",
+      "darm_smaller": "36",
+      "ties": "41",
+      "drm_smaller": "0",
+      "darm_zero_drm_nonzero": "11",
+      "eliminated_drm_already_preprocess_proved": "6",
+      "eliminated_new_preprocess_proof": "5",
+      "darm_preprocess_proved": "42",
+      "drm_preprocess_proved": "37",
+      "darm_only_preprocess_proved": "5",
+      "drm_only_preprocess_proved": "0",
+      "common_final_proved": "60",
+      "budget_reached": "6",
+      "budget_completed_pairs": "2",
+      "budget_darm_smaller": "2",
+      "budget_ties": "0",
+      "budget_drm_smaller": "0",
+      "common_proof_geomean_drm_over_darm": "2.193504502153251",
+      "darm_objective_wins": "0",
+      "objective_ties": "83",
+      "darm_objective_losses": "0",
+      "unpaired_objectives": "0"
+    },
+    {
+      "k": "3",
+      "completed_pairs": "61",
+      "darm_smaller": "40",
+      "ties": "21",
+      "drm_smaller": "0",
+      "darm_zero_drm_nonzero": "6",
+      "eliminated_drm_already_preprocess_proved": "2",
+      "eliminated_new_preprocess_proof": "4",
+      "darm_preprocess_proved": "9",
+      "drm_preprocess_proved": "5",
+      "darm_only_preprocess_proved": "4",
+      "drm_only_preprocess_proved": "0",
+      "common_final_proved": "29",
+      "budget_reached": "28",
+      "budget_completed_pairs": "11",
+      "budget_darm_smaller": "8",
+      "budget_ties": "3",
+      "budget_drm_smaller": "0",
+      "common_proof_geomean_drm_over_darm": "0.9403507615866348",
+      "darm_objective_wins": "0",
+      "objective_ties": "82",
+      "darm_objective_losses": "1",
+      "unpaired_objectives": "0"
+    },
+    {
+      "k": "4",
+      "completed_pairs": "47",
+      "darm_smaller": "28",
+      "ties": "19",
+      "drm_smaller": "0",
+      "darm_zero_drm_nonzero": "10",
+      "eliminated_drm_already_preprocess_proved": "6",
+      "eliminated_new_preprocess_proof": "4",
+      "darm_preprocess_proved": "14",
+      "drm_preprocess_proved": "11",
+      "darm_only_preprocess_proved": "4",
+      "drm_only_preprocess_proved": "1",
+      "common_final_proved": "25",
+      "budget_reached": "28",
+      "budget_completed_pairs": "5",
+      "budget_darm_smaller": "3",
+      "budget_ties": "2",
+      "budget_drm_smaller": "0",
+      "common_proof_geomean_drm_over_darm": "0.6886035540446136",
+      "darm_objective_wins": "0",
+      "objective_ties": "83",
+      "darm_objective_losses": "0",
+      "unpaired_objectives": "0"
+    },
+    {
+      "k": "5",
+      "completed_pairs": "44",
+      "darm_smaller": "24",
+      "ties": "20",
+      "drm_smaller": "0",
+      "darm_zero_drm_nonzero": "5",
+      "eliminated_drm_already_preprocess_proved": "5",
+      "eliminated_new_preprocess_proof": "0",
+      "darm_preprocess_proved": "8",
+      "drm_preprocess_proved": "8",
+      "darm_only_preprocess_proved": "0",
+      "drm_only_preprocess_proved": "0",
+      "common_final_proved": "21",
+      "budget_reached": "26",
+      "budget_completed_pairs": "3",
+      "budget_darm_smaller": "1",
+      "budget_ties": "2",
+      "budget_drm_smaller": "0",
+      "common_proof_geomean_drm_over_darm": "0.8893193265063398",
+      "darm_objective_wins": "0",
+      "objective_ties": "82",
+      "darm_objective_losses": "0",
+      "unpaired_objectives": "1"
+    }
+  ],
+  "darm_objective_losses": [
+    {
+      "k": "3",
+      "instance": "socfb-uci-uni.col",
+      "darm_objective": "11085",
+      "drm_objective": "11087",
+      "darm_remaining": "11722",
+      "drm_remaining": "11893",
+      "darm_final_exact": "0",
+      "drm_final_exact": "0"
+    }
+  ],
+  "proof_sources_by_k": [
+    {
+      "k": "2",
+      "setting": "k2-base-darm",
+      "reduction_completed": "77",
+      "residual_zero": "42",
+      "residual_at_most_lb": "42",
+      "preprocess_proved": "42",
+      "preprocess_proved_nonempty": "0",
+      "residual_zero_not_preprocess_proved": "0",
+      "final_proved": "60",
+      "bnb_proved": "18",
+      "bnb_improved_then_proved": "7"
+    },
+    {
+      "k": "3",
+      "setting": "k3-salb-darm",
+      "reduction_completed": "61",
+      "residual_zero": "9",
+      "residual_at_most_lb": "9",
+      "preprocess_proved": "9",
+      "preprocess_proved_nonempty": "0",
+      "residual_zero_not_preprocess_proved": "0",
+      "final_proved": "29",
+      "bnb_proved": "20",
+      "bnb_improved_then_proved": "15"
+    },
+    {
+      "k": "4",
+      "setting": "k4-base-darm",
+      "reduction_completed": "47",
+      "residual_zero": "14",
+      "residual_at_most_lb": "14",
+      "preprocess_proved": "14",
+      "preprocess_proved_nonempty": "0",
+      "residual_zero_not_preprocess_proved": "0",
+      "final_proved": "25",
+      "bnb_proved": "11",
+      "bnb_improved_then_proved": "7"
+    },
+    {
+      "k": "5",
+      "setting": "k5-salb-darm",
+      "reduction_completed": "44",
+      "residual_zero": "8",
+      "residual_at_most_lb": "8",
+      "preprocess_proved": "8",
+      "preprocess_proved_nonempty": "0",
+      "residual_zero_not_preprocess_proved": "0",
+      "final_proved": "21",
+      "bnb_proved": "13",
+      "bnb_improved_then_proved": "10"
+    }
+  ],
+  "proof_consistency": {
+    "at_least_one_proof": 138,
+    "at_least_two_proofs": 64
+  }
+}
