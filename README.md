@@ -8,6 +8,11 @@ This repository accompanies *Exact Maximum $k$-Club Solving via Dependency-Aware
 | [icut/](icut/) | Patched ParsimoniousKClub implementation of the ICUT baseline |
 | [nukcp/](nukcp/) | Nu$k$CP upstream link and instructions for the baseline configuration |
 
+## Benchmarks and Supplementary Material
+
+- [Benchmark instance list](benchmarks.csv) gives the 83 DIMACS filenames and the vertex and edge counts declared in their experiment input headers.
+- [Supplementary material](SupplementaryMaterial.pdf) provides correctness proofs for memory-adaptive DARM, the exact search framework, and reversible $k$-DN maintenance, along with the experimental protocol.
+
 ## Build K-SARA
 
 Use Linux, CMake 3.16 or newer, and a C++ compiler. The experiments used GCC 11.4.0 with optimization enabled. Run these commands from the repository root.
